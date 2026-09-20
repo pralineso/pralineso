@@ -14,17 +14,16 @@ Here are some ideas to get you started:
 -->
 ### 👋 Hi there!
 
-My name is Mariana.
+I'm Mariana, a Python developer working with data pipelines and data solutions.
 
-I'm a developer exploring Data Analytics projects.
+### 🛠️ About Me
 
-### ✨ About Me
-
-- 👩🏾‍💻 Currently working as a Python developer and continuously improving my skills to enhance my work.
-- 📊 Learning Data Analytics, exploring its concepts, methods, and tools out of curiosity.
-- 🏗️ Building projects to develop my skills, applying what I’ve learned from courses.
+* 👩🏾‍💻 Working with Python, SQL, ETL and data pipelines.
+* 📊 Currently deepening my knowledge of Data Engineering, including data processing, pipelines and different data architectures.
+* 🏗️ Building projects to explore and practice Data Engineering concepts.
 
 ### 📌 Additional Links
 
-- 🌱 Portfolio: [pralineso](https://pralineso.github.io/)
-- 💼 LinkedIn: [mariaxa](https://pralineso.page.link/linkedin)
+* 🌱 Portfolio: [pralineso](https://pralineso.github.io/)
+* 💼 LinkedIn: [marixaal](https://linkedin.com/in/marixaal)
+
