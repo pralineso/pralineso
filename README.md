@@ -12,18 +12,28 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-### 👋 Hi there!
+# 👋 Hi, I'm Mariana!
 
-I'm Mariana, a Python developer working with data pipelines and data solutions.
+I'm a Python developer with a bachelor's degree in Information
+Systems and professional experience in data processing,
+ETL pipelines, automation, and data validation.
 
-### 🛠️ About Me
+## 🛠️ About Me
 
-* 👩🏾‍💻 Working with Python, SQL, ETL and data pipelines.
-* 📊 Currently deepening my knowledge of Data Engineering, including data processing, pipelines and different data architectures.
-* 🏗️ Building projects to explore and practice Data Engineering concepts.
+- 👩🏾‍💻 Working with Python, SQL, data pipelines, and backend development.
+- 📊 Interested in Data Engineering, Data Quality, and Analytics.
+- 🌱 Continuously learning about data architectures, software
+  engineering, and emerging technologies.
+- 🧪 Building personal projects to explore new ideas and turn
+  knowledge into practical solutions.
 
-### 📌 Additional Links
+## 💻 Technologies & Tools
 
-* 🌱 Portfolio: [pralineso](https://pralineso.github.io/)
-* 💼 LinkedIn: [marixaal](https://linkedin.com/in/marixaal)
+Python · SQL · PostgreSQL · Pandas · Dagster · FastAPI ·
+SQLAlchemy · Pytest · Docker · Git · Power BI
+
+## 🔗 Find Me
+
+- 🌐 [Portfolio](https://pralineso.github.io/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/marixaal/)
 
